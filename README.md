@@ -1,70 +1,84 @@
-# Getting Started with Create React App
+# Course Finder ✨
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, creative React application for discovering courses with stunning UI and real-time search functionality.
 
-## Available Scripts
+## 🎨 Design Features
 
-In the project directory, you can run:
+- **Animated Gradient Background**: Dynamic, shifting gradient with subtle pattern overlay
+- **Glassmorphism UI**: Modern frosted glass effect on all cards and components
+- **Smooth Animations**: Fade-in, slide-up, and hover animations throughout
+- **Creative Typography**: Custom fonts with gradient text effects
+- **Interactive Cards**: Hover effects with scale and shadow transformations
+- **Responsive Design**: Seamlessly adapts from desktop to mobile
 
-### `npm start`
+## ⚡ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Component-Based Architecture**: Modular, reusable components
+- **Real-Time Search**: Filter courses by name or category instantly with smooth pill-shaped search bar
+- **Public API Integration**: Displays motivational quotes using the Quotable API
+- **Responsive Design**: Optimized for desktop (1600px × 900px) and mobile (414px width)
+- **Modern UI**: Creative design with gradients, animations, and glassmorphism
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Structure
 
-### `npm test`
+```
+src/
+├── components/
+│   ├── SearchBar.js       # Search input component
+│   ├── CourseList.js      # List container component
+│   ├── CourseCard.js      # Individual course card
+│   └── QuoteDisplay.js    # API-powered quote display
+├── data/
+│   └── courses.json       # Static course data
+├── App.js                 # Main application component
+└── index.js               # Entry point
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation
 
-### `npm run build`
+```bash
+cd course-finder
+npm install
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Running Locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The app will open at `http://localhost:3000`
 
-### `npm run eject`
+## Building for Production
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm run build
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Deployment
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This application can be deployed to:
+- **Netlify**: Drag and drop the `build` folder or connect your GitHub repo
+- **Vercel**: Import your GitHub repository for automatic deployment
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Technologies Used
 
-## Learn More
+- React 18
+- CSS3 (Flexbox & Grid)
+- Quotable API for motivational quotes
+- Create React App
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Course Data
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The application includes 10 sample courses across various categories:
+- Web Development
+- Programming
+- Design
+- Computer Science
+- Data Science
+- Mobile Development
+- Database
 
-### Code Splitting
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT

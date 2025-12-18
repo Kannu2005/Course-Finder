@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Introduction to React",
+    "category": "Web Development",
+    "link": "https://react.dev/learn",
+    "icon": "⚛️",
+    "color": "#61dafb"
+  },
+  {
+    "id": 2,
+    "name": "Advanced JavaScript",
+    "category": "Programming",
+    "link": "https://javascript.info/",
+    "icon": "🚀",
+    "color": "#f7df1e"
+  },
+  {
+    "id": 3,
+    "name": "Python for Beginners",
+    "category": "Programming",
+    "link": "https://www.python.org/about/gettingstarted/",
+    "icon": "🐍",
+    "color": "#3776ab"
+  },
+  {
+    "id": 4,
+    "name": "UI/UX Design Fundamentals",
+    "category": "Design",
+    "link": "https://www.interaction-design.org/literature",
+    "icon": "🎨",
+    "color": "#ff6b6b"
+  },
+  {
+    "id": 5,
+    "name": "Node.js Backend Development",
+    "category": "Web Development",
+    "link": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "icon": "💚",
+    "color": "#68a063"
+  },
+  {
+    "id": 6,
+    "name": "Data Structures and Algorithms",
+    "category": "Computer Science",
+    "link": "https://www.geeksforgeeks.org/data-structures/",
+    "icon": "🧮",
+    "color": "#9b59b6"
+  },
+  {
+    "id": 7,
+    "name": "Machine Learning Basics",
+    "category": "Data Science",
+    "link": "https://www.coursera.org/learn/machine-learning",
+    "icon": "🤖",
+    "color": "#e74c3c"
+  },
+  {
+    "id": 8,
+    "name": "Mobile App Development with React Native",
+    "category": "Mobile Development",
+    "link": "https://reactnative.dev/docs/getting-started",
+    "icon": "📱",
+    "color": "#61dafb"
+  },
+  {
+    "id": 9,
+    "name": "CSS Grid and Flexbox",
+    "category": "Web Development",
+    "link": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+    "icon": "🎯",
+    "color": "#264de4"
+  },
+  {
+    "id": 10,
+    "name": "Database Design with SQL",
+    "category": "Database",
+    "link": "https://www.w3schools.com/sql/",
+    "icon": "🗄️",
+    "color": "#00758f"
+  }
+]
